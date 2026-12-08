@@ -28,7 +28,7 @@ classifiers = [
 
 requires-python = ">=3.12"
 dependencies = [
-    "ctapipe==0.31",
+    "ctapipe~=0.33",
     "astropy",
     "eventio",
     "numpy",
